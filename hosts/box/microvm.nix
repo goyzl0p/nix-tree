@@ -97,6 +97,12 @@ in
         host.port = 2223;
         guest.port = 22;
       }
+      {
+        from = "host";
+        host.address = "127.0.0.1";
+        host.port = 6767;
+        guest.port = 6767;
+      }
     ];
   };
 }

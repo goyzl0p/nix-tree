@@ -20,6 +20,7 @@
       home-manager
 
       pi
+      paseo
       fish
       direnv
       git
